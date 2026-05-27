@@ -1,0 +1,75 @@
+/* S14 奢华酒红风 - 全局主题变量 */
+:root {
+  --primary-color: #7B2D3B;
+  --primary-light: #F5E6EA;
+  --primary-dark: #5C1A2A;
+  --accent-color: #C9A96E;
+  --accent-light: #F5EDD6;
+  --accent-dark: #9E7F49;
+
+  --bg-color: #FBF9F7;
+  --content-bg: #FFFFFF;
+  --card-bg: #FFFFFF;
+
+  --menu-bg: #1C1C1E;
+  --menu-text: #A0A0A5;
+  --menu-active-bg: #7B2D3B;
+  --menu-active-text: #FFFFFF;
+  --menu-hover-bg: #2C2C2E;
+
+  --header-bg: #7B2D3B;
+  --header-text: #FFFFFF;
+
+  --text-primary: #1C1C1E;
+  --text-secondary: #6B6B6B;
+  --text-muted: #9A9A9A;
+
+  --border-color: #E8E0D8;
+  --border-accent: #C9A96E;
+
+  --radius-small: 6px;
+  --radius-medium: 8px;
+  --radius-large: 10px;
+
+  --shadow-card: 0 4px 16px rgba(124, 45, 59, 0.06);
+  --shadow-gold: 0 2px 8px rgba(201, 169, 110, 0.15);
+
+  /* 覆盖 Element Plus 主色 */
+  --el-color-primary: #7B2D3B;
+  --el-color-primary-light-3: #9A4A58;
+  --el-color-primary-light-5: #B77782;
+  --el-color-primary-light-7: #D5A7AE;
+  --el-color-primary-light-9: #F5E6EA;
+  --el-color-primary-dark-2: #5C1A2A;
+}
+
+/* Element Plus 按钮主色重写（Vue3 中通过 CSS 变量可直接覆盖） */
+.el-button--primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+.el-pagination .is-active,
+.el-pager li.is-active {
+  color: var(--primary-color) !important;
+}
+
+.el-tag {
+  border-color: var(--accent-color);
+  color: var(--primary-color);
+}
+
+.el-link.el-link--primary {
+  color: var(--primary-color) !important;
+}
+
+/* 金色分割/强调线 */
+.s14-divider-gold {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-color), transparent);
+}
